@@ -37,8 +37,8 @@ export const personal = {
 
   summary: [
     'Software Engineer with 5+ years of experience developing scalable web applications using PHP, Laravel, ReactJS, JavaScript, and MySQL.',
-    'Experienced in building REST APIs, integrating third-party services and payment gateways, optimizing SQL queries, and delivering production-ready features for recruitment, e-commerce, and enterprise platforms.',
-    'Strong problem solver with hands-on experience in AI-powered recruitment solutions, backend architecture, application performance optimization, and cross-functional collaboration.',
+    'Experienced in building REST APIs, integrating third-party services and payment gateways (JazzCash, Easypaisa, PayFast), building search with Apache Solr, optimizing SQL queries, and delivering production-ready features for recruitment, e-commerce, and enterprise platforms.',
+    'Strong problem solver with hands-on experience in AI-powered recruitment solutions built on the OpenAI API, backend architecture, application performance optimization, and cross-functional collaboration.',
   ],
 }
 
@@ -52,7 +52,7 @@ export const hero = {
     { text: 'problems.', accent: true },
   ],
   intro:
-    "I'm a Software Engineer with 5+ years of experience building web applications, developing backend systems and delivering production-ready solutions. My work spans PHP, Laravel, ReactJS, database optimization and AI-powered recruitment platforms.",
+    "I'm a Software Engineer with 5+ years of experience building web applications, developing backend systems and delivering production-ready solutions. My work spans PHP, Laravel, ReactJS, MySQL and Solr, and AI-powered recruitment platforms built on the OpenAI API.",
   facts: [
     { label: 'Role', value: 'Software Engineer' },
     { label: 'Experience', value: '5+ years' },

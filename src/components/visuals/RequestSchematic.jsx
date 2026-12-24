@@ -41,7 +41,7 @@ export default function RequestSchematic() {
       <svg viewBox="0 0 440 480" role="img" aria-labelledby="fig1-title fig1-desc" className="block h-auto w-full">
         <title id="fig1-title">Request path diagram</title>
         <desc id="fig1-desc">
-          A client built with ReactJS calls a REST API served by a Laravel application, which reads and writes MySQL and connects to AI recruitment features, payment gateways and third-party services.
+          A client built with ReactJS calls a REST API served by a PHP application, which reads and writes MySQL, queries Apache Solr for search, and connects to AI recruitment features, payment gateways and third-party services.
         </desc>
 
         {/* drafting ticks */}
@@ -51,6 +51,7 @@ export default function RequestSchematic() {
         <path d={spine} className="stroke-line-strong" strokeWidth="1" fill="none" />
         <path id="branch-left" d="M110 262 H68 V172" className="stroke-line-strong" strokeWidth="1" strokeDasharray="3 4" fill="none" />
         <path id="branch-right" d="M330 262 H372 V172" className="stroke-line-strong" strokeWidth="1" strokeDasharray="3 4" fill="none" />
+        <path d="M110 302 H68 V388" className="stroke-line-strong" strokeWidth="1" strokeDasharray="3 4" fill="none" />
         <path d="M330 302 H372 V388" className="stroke-line-strong" strokeWidth="1" strokeDasharray="3 4" fill="none" />
 
         {/* connector labels */}
@@ -60,10 +61,11 @@ export default function RequestSchematic() {
 
         <Box x={150} y={24} w={140} h={44} label="CLIENT · REACTJS" />
         <Box x={150} y={128} w={140} h={44} label="REST API" />
-        <Box x={110} y={232} w={220} h={96} label="LARAVEL APPLICATION" caption="MODELS · CONTROLLERS · VIEWS" highlight />
+        <Box x={110} y={232} w={220} h={96} label="PHP APPLICATION" caption="MODELS · CONTROLLERS · VIEWS" highlight />
         <Box x={8} y={128} w={120} h={44} label="AI FEATURES" />
         <Box x={312} y={128} w={120} h={44} label="PAYMENTS" />
         <Box x={312} y={388} w={120} h={44} label="THIRD-PARTY" />
+        <Box x={8} y={388} w={120} h={44} label="APACHE SOLR" />
 
         {/* database cylinder */}
         <g>
@@ -73,7 +75,7 @@ export default function RequestSchematic() {
         </g>
 
         {/* node joints */}
-        {[[220, 68], [220, 128], [220, 172], [220, 232], [220, 328], [110, 262], [330, 262], [330, 302]].map(([cx, cy]) => (
+        {[[220, 68], [220, 128], [220, 172], [220, 232], [220, 328], [110, 262], [330, 262], [330, 302], [110, 302]].map(([cx, cy]) => (
           <rect key={`${cx}-${cy}`} x={cx - 2} y={cy - 2} width="4" height="4" className="fill-sage" />
         ))}
 

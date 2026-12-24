@@ -2,8 +2,8 @@ import { skills } from '../data/skills.js'
 import Reveal from './ui/Reveal.jsx'
 import SectionHeader from './ui/SectionHeader.jsx'
 
-// 6-column desktop grid: three categories on the first row, two wider ones below.
-const spans = ['lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-3', 'lg:col-span-3']
+// 6-column desktop grid: three categories on the first row, then pairs of wider ones.
+const spans = ['lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-3', 'lg:col-span-3', 'lg:col-span-3', 'lg:col-span-3']
 
 export default function Skills() {
   return (

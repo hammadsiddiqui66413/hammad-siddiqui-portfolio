@@ -8,7 +8,7 @@ export const about = {
   focus: [
     {
       title: 'Backend Engineering',
-      text: 'Developing maintainable backend applications with PHP and Laravel, organised around clear models, services and routes.',
+      text: 'Developing maintainable backend applications in PHP — custom PHP at Naseeb Networks, Laravel in earlier roles.',
     },
     {
       title: 'API Development',
@@ -16,11 +16,11 @@ export const about = {
     },
     {
       title: 'Database Optimization',
-      text: 'Designing MySQL schemas and optimizing queries and backend processes where they slow a workflow down.',
+      text: 'Designing MySQL schemas, optimizing queries, and building search with Apache Solr.',
     },
     {
       title: 'AI-powered Product Development',
-      text: 'Developing AI-powered recruitment features for RozeeGPT at Naseeb Networks.',
+      text: 'Developing AI-powered recruitment features for RozeeGPT on the OpenAI API, including embeddings.',
     },
     {
       title: 'Application Reliability',
