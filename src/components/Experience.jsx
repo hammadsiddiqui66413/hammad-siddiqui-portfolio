@@ -45,6 +45,13 @@ function Entry({ job, compact }) {
             </li>
           ))}
         </ul>
+        {job.stack?.length > 0 && (
+          <p className="mt-5 font-mono text-[0.72rem] leading-relaxed tracking-[0.04em] text-mute">
+            <span className="text-sage">Stack</span>
+            <span className="mx-2 text-line-strong">/</span>
+            {job.stack.join(' · ')}
+          </p>
+        )}
       </Reveal>
     </li>
   )

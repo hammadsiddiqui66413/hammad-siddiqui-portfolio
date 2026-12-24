@@ -11,6 +11,7 @@ export const experience = [
     start: '2024-11',
     location: 'Lahore, Pakistan',
     project: 'RozeeGPT',
+    stack: ['PHP', 'MySQL', 'Apache Solr', 'OpenAI API', 'ReactJS', 'Material UI', 'Cloudflare Workers', 'GitLab CI/CD'],
     current: true,
     tier: 'primary',
     responsibilities: [
@@ -34,6 +35,7 @@ export const experience = [
     start: '2023-12',
     location: 'Lahore, Pakistan',
     project: 'Retailync',
+    stack: ['PHP', 'Laravel', 'MySQL', 'REST APIs'],
     tier: 'primary',
     responsibilities: [
       'Developed backend modules for a sales and distribution platform.',
@@ -51,6 +53,7 @@ export const experience = [
     start: '2021-11',
     location: 'Lahore, Pakistan',
     project: 'Trade-in module',
+    stack: ['PHP', 'Laravel', 'MySQL'],
     tier: 'primary',
     responsibilities: [
       'Developed and optimized the core Trade-in module, streamlining workflows for product returns, trade-ins and exchanges.',
@@ -65,6 +68,7 @@ export const experience = [
     period: 'Aug 2021 – Oct 2021',
     start: '2021-08',
     location: 'Lahore, Pakistan',
+    stack: ['PHP', 'Laravel', 'MySQL'],
     tier: 'earlier',
     responsibilities: [
       'Completed a backend engineering programme focused on the PHP Laravel framework.',
@@ -79,6 +83,7 @@ export const experience = [
     period: 'Jan 2021 – May 2021',
     start: '2021-01',
     location: 'Lahore, Pakistan',
+    stack: ['HTML5', 'CSS3', 'jQuery'],
     tier: 'earlier',
     responsibilities: [
       'Developed and maintained responsive, cross-browser web pages using HTML5, CSS3 and jQuery.',

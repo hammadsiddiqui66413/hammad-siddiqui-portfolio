@@ -58,11 +58,6 @@ export const skills = [
     ],
   },
   {
-    id: 'cloud',
-    title: 'Cloud & DevOps',
-    items: ['Cloudflare Workers (TypeScript)', 'GitLab CI/CD', 'AWS S3'],
-  },
-  {
     id: 'tools',
     title: 'Tools & Testing',
     items: ['Git', 'GitHub', 'GitLab', 'Composer', 'Postman', 'PHPUnit', 'Agile Methodologies'],
