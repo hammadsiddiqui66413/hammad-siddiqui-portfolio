@@ -1,0 +1,85 @@
+/**
+ * Employment history, newest first. Source: CV.
+ * tier 'primary' → full timeline entry; 'earlier' → compact entry.
+ */
+export const experience = [
+  {
+    id: 'naseeb',
+    company: 'Naseeb Networks',
+    role: 'PHP Developer',
+    period: 'Nov 2024 – Present',
+    start: '2024-11',
+    location: 'Lahore, Pakistan',
+    project: 'RozeeGPT',
+    current: true,
+    tier: 'primary',
+    responsibilities: [
+      'Develop and maintain backend features for RozeeGPT using PHP and Laravel.',
+      'Design and integrate REST APIs.',
+      'Integrate third-party services, including payment gateways.',
+      'Develop AI-powered recruitment features.',
+      'Optimize SQL queries and backend logic.',
+      'Collaborate with frontend developers, QA engineers and product managers.',
+      'Investigate production issues and maintain platform stability.',
+    ],
+  },
+  {
+    id: 'allied',
+    company: 'Allied Consultants',
+    role: 'PHP Laravel Developer',
+    period: 'Dec 2023 – Oct 2024',
+    start: '2023-12',
+    location: 'Lahore, Pakistan',
+    project: 'Retailync',
+    tier: 'primary',
+    responsibilities: [
+      'Developed backend modules for a sales and distribution platform.',
+      'Implemented APIs and business workflows for inventory and sales operations.',
+      'Optimized SQL queries and backend processes.',
+      'Worked with stakeholders to deliver production-ready features.',
+      'Resolved production issues.',
+    ],
+  },
+  {
+    id: 'cartlow',
+    company: 'Cartlow',
+    role: 'PHP Laravel Developer',
+    period: 'Nov 2021 – Nov 2023',
+    start: '2021-11',
+    location: 'Lahore, Pakistan',
+    project: 'Trade-in module',
+    tier: 'primary',
+    responsibilities: [
+      'Developed and optimized the core Trade-in module, streamlining workflows for product returns, trade-ins and exchanges.',
+      'Integrated backend business logic with existing platform services alongside cross-functional teams.',
+      'Designed database schemas and logic to support high-volume transaction processing.',
+    ],
+  },
+  {
+    id: 'vision',
+    company: 'Vision Technologies',
+    role: 'PHP Laravel Developer (Intern)',
+    period: 'Aug 2021 – Oct 2021',
+    start: '2021-08',
+    location: 'Lahore, Pakistan',
+    tier: 'earlier',
+    responsibilities: [
+      'Completed a backend engineering programme focused on the PHP Laravel framework.',
+      'Applied software engineering principles to design and build testable web applications.',
+      'Gained practical experience in relational database management, data population and secure backend routing.',
+    ],
+  },
+  {
+    id: 'oxygen',
+    company: 'Oxygen Group of Companies',
+    role: 'Frontend Developer',
+    period: 'Jan 2021 – May 2021',
+    start: '2021-01',
+    location: 'Lahore, Pakistan',
+    tier: 'earlier',
+    responsibilities: [
+      'Developed and maintained responsive, cross-browser web pages using HTML5, CSS3 and jQuery.',
+      'Translated UI/UX wireframes into interactive frontend interfaces for mobile and desktop.',
+    ],
+  },
+]
