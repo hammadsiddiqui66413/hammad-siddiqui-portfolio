@@ -15,16 +15,14 @@ export const experience = [
     current: true,
     tier: 'primary',
     responsibilities: [
-      'Develop and maintain backend features for RozeeGPT using PHP and MySQL.',
-      'Develop AI-powered recruitment features using the OpenAI API, including embeddings.',
-      'Build and optimize search with Apache Solr.',
-      'Design and integrate REST APIs for React frontends and third-party services.',
-      'Integrate payment gateways (JazzCash, Easypaisa, PayFast) and services including the WhatsApp API, Google APIs and webhooks.',
-      'Build React interfaces with Material UI, and internal tools with Tailwind CSS, htmx and Alpine.js.',
-      'Develop Cloudflare Workers in TypeScript and maintain scheduled cron jobs.',
-      'Ship releases through GitLab CI/CD pipelines across test, QA, beta and live environments.',
-      'Optimize SQL queries and backend logic.',
-      'Investigate production issues and maintain platform stability, working with frontend developers, QA engineers and product managers.',
+      "Write and maintain the PHP and MySQL backend for RozeeGPT's job seeker and employer features.",
+      "Built AI recruitment features on the OpenAI API, including work with embeddings.",
+      "Maintain and tune the Apache Solr search.",
+      "Integrated JazzCash, Easypaisa and PayFast for payments, along with the WhatsApp API, Google APIs and webhooks.",
+      "Build React screens with Material UI, and an internal support panel with Tailwind CSS, htmx and Alpine.js.",
+      "Write Cloudflare Workers in TypeScript and keep the scheduled cron jobs running.",
+      "Release through GitLab CI/CD to test, QA, beta and live servers.",
+      "Track down production bugs and slow SQL queries and fix them, working closely with QA and product managers.",
     ],
   },
   {
@@ -38,11 +36,10 @@ export const experience = [
     stack: ['PHP', 'Laravel', 'MySQL', 'REST APIs'],
     tier: 'primary',
     responsibilities: [
-      'Developed backend modules for a sales and distribution platform.',
-      'Implemented APIs and business workflows for inventory and sales operations.',
-      'Optimized SQL queries and backend processes.',
-      'Worked with stakeholders to deliver production-ready features.',
-      'Resolved production issues.',
+      "Built backend modules for Retailync, a sales and distribution system used by retail businesses.",
+      "Wrote the APIs and workflow logic for inventory and sales.",
+      "Sped up slow SQL queries and background processes.",
+      "Worked directly with stakeholders on new features and fixed issues reported from production.",
     ],
   },
   {
@@ -56,9 +53,9 @@ export const experience = [
     stack: ['PHP', 'Laravel', 'MySQL'],
     tier: 'primary',
     responsibilities: [
-      'Developed and optimized the core Trade-in module, streamlining workflows for product returns, trade-ins and exchanges.',
-      'Integrated backend business logic with existing platform services alongside cross-functional teams.',
-      'Designed database schemas and logic to support high-volume transaction processing.',
+      "Developed and improved Cartlow's Trade-in module, which handles product returns, trade-ins and exchanges.",
+      "Connected the trade-in logic to the platform's other services together with the wider team.",
+      "Designed database tables and logic to handle a high volume of transactions.",
     ],
   },
   {
@@ -71,9 +68,8 @@ export const experience = [
     stack: ['PHP', 'Laravel', 'MySQL'],
     tier: 'earlier',
     responsibilities: [
-      'Completed a backend engineering programme focused on the PHP Laravel framework.',
-      'Applied software engineering principles to design and build testable web applications.',
-      'Gained practical experience in relational database management, data population and secure backend routing.',
+      "Three-month internship focused on backend development with Laravel.",
+      "Built small web applications, working with relational databases, data seeding and secure routing.",
     ],
   },
   {
@@ -86,8 +82,8 @@ export const experience = [
     stack: ['HTML5', 'CSS3', 'jQuery'],
     tier: 'earlier',
     responsibilities: [
-      'Developed and maintained responsive, cross-browser web pages using HTML5, CSS3 and jQuery.',
-      'Translated UI/UX wireframes into interactive frontend interfaces for mobile and desktop.',
+      "Built and maintained responsive pages in HTML5, CSS3 and jQuery that worked across browsers.",
+      "Turned UI/UX wireframes into working pages for mobile and desktop.",
     ],
   },
 ]

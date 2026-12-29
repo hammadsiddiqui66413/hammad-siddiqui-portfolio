@@ -31,10 +31,9 @@ export function renderCv({ personal, experience, skills, education, languages })
 
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8" />
-<title>${esc(personal.name)} — ${esc(personal.title)} — CV</title>
+<title>${esc(personal.name)} CV</title>
 <meta name="author" content="${esc(personal.name)}" />
-<meta name="subject" content="Curriculum Vitae — ${esc(personal.title)}" />
-<meta name="keywords" content="${esc(skills.flatMap((g) => g.items).join(', '))}" />
+<meta name="subject" content="CV" />
 <style>
   @page { size: A4; margin: 13mm 15mm 13mm 15mm; }
   * { box-sizing: border-box; }
@@ -129,8 +128,7 @@ export function renderCv({ personal, experience, skills, education, languages })
   <header>
     <div>
       <h1>${esc(personal.name)}</h1>
-      <p class="headline">${esc(personal.title)} · Backend &amp; AI-Powered Products</p>
-      <p class="focus">${personal.positioning.slice(1).map(esc).join(' · ')}</p>
+      <p class="headline">${esc(personal.title)}</p>
     </div>
     ${[contacts.slice(0, 3), contacts.slice(3)]
       .filter((row) => row.length)
@@ -160,7 +158,7 @@ export function renderCv({ personal, experience, skills, education, languages })
     ${education
       .map(
         (e) =>
-          `<div class="edu"><span class="what"><b>${esc(e.degree)}</b> — ${esc(e.institution)}</span><span class="when">${esc(e.period)} | ${esc(e.location)}</span></div>`,
+          `<div class="edu"><span class="what"><b>${esc(e.degree)}</b>, ${esc(e.institution)}</span><span class="when">${esc(e.period)} | ${esc(e.location)}</span></div>`,
       )
       .join('\n    ')}
   </section>

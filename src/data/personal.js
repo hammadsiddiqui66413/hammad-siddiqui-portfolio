@@ -35,10 +35,11 @@ export const personal = {
     'AI-Powered Recruitment Solutions',
   ],
 
+  // Written to read plainly: specific facts, varied sentences, no stock CV phrases.
   summary: [
-    'Software Engineer with 5+ years of experience developing scalable web applications using PHP, Laravel, ReactJS, JavaScript, and MySQL.',
-    'Experienced in building REST APIs, integrating third-party services and payment gateways (JazzCash, Easypaisa, PayFast), building search with Apache Solr, optimizing SQL queries, and delivering production-ready features for recruitment, e-commerce, and enterprise platforms.',
-    'Strong problem solver with hands-on experience in AI-powered recruitment solutions built on the OpenAI API, backend architecture, application performance optimization, and cross-functional collaboration.',
+    'Software engineer in Lahore with over five years of PHP experience, most of it on the backend.',
+    'At Naseeb Networks I work on RozeeGPT, writing the PHP and MySQL code behind its recruitment features, looking after the Solr search, and connecting the product to the OpenAI API, WhatsApp and local payment gateways.',
+    'Before that I built Laravel applications for a retail sales and distribution platform at Allied Consultants and for the trade-in system at Cartlow.',
   ],
 }
 
